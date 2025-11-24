@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UK Travel Vaccination Checker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 UK Travel Vaccination Checker</h1>
+            <p class="subtitle">Find out which vaccinations you need for your overseas travel</p>
+        </header>
+
+        <div class="search-section">
+            <label for="destination-search">Search for your destination:</label>
+            <input type="text" id="destination-search" placeholder="Type a country or region...">
+            <div id="search-results"></div>
+        </div>
+
+        <div class="filter-section">
+            <label for="region-filter">Or browse by region:</label>
+            <select id="region-filter">
+                <option value="all">All Destinations</option>
+                <option value="africa">Africa</option>
+                <option value="asia">Asia</option>
+                <option value="central-america">Central America</option>
+                <option value="south-america">South America</option>
+                <option value="middle-east">Middle East</option>
+                <option value="oceania">Oceania</option>
+                <option value="europe">Europe</option>
+            </select>
+        </div>
+
+        <div id="results-container">
+            <p class="instruction">👆 Search or select a region to see vaccination requirements</p>
+        </div>
+
+        <div class="info-section">
+            <h2>Important Information</h2>
+            <div class="info-cards">
+                <div class="info-card">
+                    <h3>⏰ Book Early</h3>
+                    <p>Some vaccines require multiple doses over weeks or months. Book your travel clinic appointment 6-8 weeks before travel.</p>
+                </div>
+                <div class="info-card">
+                    <h3>💉 Routine Vaccines</h3>
+                    <p>Ensure you're up to date with UK routine vaccines: MMR, Tetanus, Diphtheria, Polio, and COVID-19.</p>
+                </div>
+                <div class="info-card">
+                    <h3>🏥 Consult a Professional</h3>
+                    <p>This tool provides general guidance. Always consult with a travel health clinic or GP for personalized advice.</p>
+                </div>
+                <div class="info-card">
+                    <h3>📋 Yellow Fever Certificate</h3>
+                    <p>Some countries require proof of Yellow Fever vaccination for entry. Check specific entry requirements.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="vaccine-info-section">
+            <h2>Vaccine Information</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">Hepatitis A</button>
+                    <div class="accordion-content">
+                        <p><strong>Protection:</strong> Liver infection spread through contaminated food and water</p>
+                        <p><strong>Schedule:</strong> 1 dose before travel, booster at 6-12 months for long-term protection</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Hepatitis B</button>
+                    <div class="accordion-content">
+                        <p><strong>Protection:</strong> Liver infection spread through blood and body fluids</p>
+                        <p><strong>Schedule:</strong> 3 doses over 6 months (accelerated schedule available)</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Typhoid</button>
+                    <div class="accordion-content">
+                        <p><strong>Protection:</strong> Bacterial infection from contaminated food and water</p>
+                        <p><strong>Schedule:</strong> 1 dose, lasts 3 years</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Yellow Fever</button>
+                    <div class="accordion-content">
+                        <p><strong>Protection:</strong> Viral infection spread by mosquitoes</p>
+                        <p><strong>Schedule:</strong> 1 dose, provides lifetime protection. Certificate required for some countries.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Rabies</button>
+                    <div class="accordion-content">
+                        <p><strong>Protection:</strong> Fatal viral infection from animal bites</p>
+                        <p><strong>Schedule:</strong> 3 doses over 21-28 days</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Japanese Encephalitis</button>
+                    <div class="accordion-content">
+                        <p><strong>Protection:</strong> Viral infection spread by mosquitoes in rural Asia</p>
+                        <p><strong>Schedule:</strong> 2 doses over 28 days</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Meningitis ACWY</button>
+                    <div class="accordion-content">
+                        <p><strong>Protection:</strong> Bacterial infection causing meningitis</p>
+                        <p><strong>Schedule:</strong> 1 dose, booster after 5 years if still at risk</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Cholera</button>
+                    <div class="accordion-content">
+                        <p><strong>Protection:</strong> Bacterial infection from contaminated water</p>
+                        <p><strong>Schedule:</strong> Oral vaccine, 2 doses</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>⚠️ <strong>Disclaimer:</strong> This information is for general guidance only. Always consult a healthcare professional or travel clinic for personalized medical advice.</p>
+            <p>Data based on NHS and UK travel health guidelines. Last updated: November 2024</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
